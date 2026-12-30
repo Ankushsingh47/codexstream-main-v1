@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CodeXstream · Web, apps and growth studio in Mohali and Chandigarh</title>
+<meta name="description" content="CodeXstream is a web development and digital agency in Mohali, next to Chandigarh. Custom websites, mobile apps, software and digital marketing.">
+<meta name="theme-color" content="#EDEAE3">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+<div id="loader" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#FF4A1C"/><path d="M9 9 23 23" stroke="#0E0F12" stroke-width="3.2" stroke-linecap="round"/><path d="M9 23c4.4-1 5.4-4.2 7-6.9s3.2-5.4 7-6.1" stroke="#0E0F12" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><i><b id="ldb"></b></i></div>
+
+<canvas id="world" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div><div class="vig" aria-hidden="true"></div>
+
+<!-- HUD -->
+<header class="top">
+  <a class="logo" href="#" data-p="0" aria-label="CodeXstream, back to start"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#FF4A1C"/><path d="M9 9 23 23" stroke="#0E0F12" stroke-width="3.2" stroke-linecap="round"/><path d="M9 23c4.4-1 5.4-4.2 7-6.9s3.2-5.4 7-6.1" stroke="#0E0F12" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg><span>Code<em>X</em>stream</span></a>
+  <div class="tr"><button class="pill ghost" id="idxBtn" aria-expanded="false" aria-controls="idx"><span>Index</span><i></i></button><a class="pill solid" href="#" data-p="12.9">Start a project</a></div>
+</header>
+<div class="cn tl" aria-hidden="true"></div><div class="cn tr2" aria-hidden="true"></div><div class="cn bl" aria-hidden="true"></div><div class="cn br" aria-hidden="true"></div>
+<div class="chap" aria-hidden="true"><span class="cnum" id="cnum">01</span><span class="cname" id="cname">Signal</span><i class="prog"><b id="prog"></b></i></div>
+<div class="fig" aria-hidden="true"><span id="figt">FIG. 01 · Stream</span><span id="coord">x 0.00 · y 0.00 · z 0.00</span></div>
+
+<!-- SCENES -->
+<main id="stage">
+
+<section class="sc s0" id="s0" aria-label="Signal">
+  <div class="in">
+    <p class="kick px" style="--d:6">Web · Apps · Growth &nbsp;/&nbsp; Mohali, Chandigarh</p>
+    <h1 class="mega px" style="--d:14" data-split>We turn noise into <em>software.</em></h1>
+    <p class="lede px" style="--d:10">CodeXstream builds custom websites, mobile apps and digital marketing for businesses that want to be found, used and remembered. Scroll, and watch an idea take shape.</p>
+    <div class="acts px" style="--d:8"><a class="pill solid big" href="#" data-p="12.9">Start a project</a><a class="pill ghost big" href="#" data-p="10.1">See selected work</a></div>
+  </div>
+</section>
+
+<section class="sc s1" id="s1" aria-label="Structure">
+  <div class="in">
+    <p class="kick px" style="--d:6">02 · Structure</p>
+    <h2 class="h px" style="--d:12" data-split>Structure, <em>first.</em></h2>
+    <p class="lede px" style="--d:8">Before a single screen exists, we map the system underneath it. Four things we hold ourselves to.</p>
+  </div>
+  <article class="note n1" data-win="1.7 1.95 2.3 2.55"><b>01</b><h3>Expand your reach</h3><p>A custom website helps you connect with more customers than ever before.</p></article>
+  <article class="note n2" data-win="1.95 2.2 2.5 2.75"><b>02</b><h3>Built for growth</h3><p>Web development drives growth and success for businesses of all sizes.</p></article>
+  <article class="note n3" data-win="2.2 2.45 2.75 2.98"><b>03</b><h3>Expert team</h3><p>Specialists in development, design and digital marketing, aiming to exceed your expectations.</p></article>
+  <article class="note n4" data-win="2.42 2.65 2.9 3.12"><b>04</b><h3>On time, on budget</h3><p>Software built to your needs, delivered within the limits we agree together.</p></article>
+</section>
+
+<section class="sc s2" id="s2" aria-label="Capabilities">
+  <div class="in">
+    <p class="kick px" style="--d:6">03 · Capabilities &nbsp;<span class="hintx">Hover a line, or keep scrolling</span></p>
+    <ul class="svl" id="svl">
+      <li><button type="button" data-i="0"><i>01</i><span>Web development</span></button></li>
+      <li><button type="button" data-i="1"><i>02</i><span>App development</span></button></li>
+      <li><button type="button" data-i="2"><i>03</i><span>Digital marketing</span></button></li>
+      <li><button type="button" data-i="3"><i>04</i><span>Custom software</span></button></li>
+      <li><button type="button" data-i="4"><i>05</i><span>Web design</span></button></li>
+      <li><button type="button" data-i="5"><i>06</i><span>Industry tech</span></button></li>
+    </ul>
+    <div class="sdesc" id="sdesc" aria-live="polite">
+      <p data-i="0">Powerful, unique software built to meet your needs within agreed time and budget limits. Custom builds, Magento and WordPress.</p>
+      <p data-i="1">Mobile apps for iOS, Android and Windows that drive engagement, improve retention and grow revenue.</p>
+      <p data-i="2">SEO, social media and PPC that bring in leads and open up markets you have not reached yet.</p>
+      <p data-i="3">A software solution designed and built around your business needs, then tested to be fast and bug-free.</p>
+      <p data-i="4">A complete design team creating the finest designs for your business, from web interfaces to graphics.</p>
+      <p data-i="5">Solutions shaped by careful requirements analysis, so the product fits how your sector actually works.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sc s3" id="s3" aria-label="Method">
+  <div class="in top3">
+    <p class="kick px" style="--d:6">04 · Method</p>
+    <h2 class="h sm px" style="--d:10">Six steps, one direction.</h2>
+  </div>
+  <div class="steps" id="steps">
+    <article class="stp"><b>01</b><h3>Discovery</h3><p>We uncover your business needs, competitors and audience to build a custom strategy.</p></article>
+    <article class="stp"><b>02</b><h3>Planning</h3><p>A comprehensive project plan that lines up with your business goals.</p></article>
+    <article class="stp"><b>03</b><h3>Design</h3><p>Interfaces and flows shaped around your brand and your customers.</p></article>
+    <article class="stp"><b>04</b><h3>Development</h3><p>Expert developers and designers put the strategy into action.</p></article>
+    <article class="stp"><b>05</b><h3>Testing</h3><p>Quality assurance to keep the product high-performing and bug-free.</p></article>
+    <article class="stp"><b>06</b><h3>Growth</h3><p>SEO, social media and PPC to promote your site and drive traffic.</p></article>
+  </div>
+</section>
+
+<section class="sc s4" id="s4" aria-label="Work">
+  <div class="in">
+    <p class="kick px" style="--d:6">05 · Selected work</p>
+    <ol class="pw" id="pw">
+      <li data-i="0"><a href="https://apps.apple.com/us/app/edge-ai-sports-intelligence/id6772319600" rel="noopener"><span class="pn">Edge AI</span><span class="pm">Mobile app · Sports tech<br>Node JS · iOS · Android</span></a><p>A live iOS and Android app for sports intelligence. View on the App Store ↗</p></li>
+      <li data-i="1"><a href="https://www.luxurylimoparis.fr/" rel="noopener"><span class="pn">Luxury Limo</span><span class="pm">Web platform · Travel<br>Next JS · PostgreSQL</span></a><p>Booking website for a luxury limo service in Paris. Visit luxurylimoparis.fr ↗</p></li>
+      <li data-i="2"><a href="https://www.babycouture.in/" rel="noopener"><span class="pn">Baby Couture</span><span class="pm">E-commerce · Retail<br>Magento</span></a><p>An online baby store built on Magento. Visit babycouture.in ↗</p></li>
+    </ol>
+  </div>
+  <div class="ribbon" aria-label="Industries we work in"><div class="rb" id="rb"><span>Sports tech</span><span>Travel</span><span>E-commerce</span><span>Education</span><span>Real estate</span><span>Hospitality</span><span>Talent and careers</span></div></div>
+</section>
+
+<section class="sc s5" id="s5" aria-label="Contact">
+  <div class="in">
+    <p class="kick px" style="--d:6">06 · Contact</p>
+    <h2 class="mega px" style="--d:14" data-split>Let’s build what’s <em>next.</em></h2>
+    <p class="lede px" style="--d:8">Tell us about your business dream and we will help turn it into a reality.</p>
+    <div class="acts px" style="--d:8"><a class="pill solid big" href="mailto:info@codexstream.com?subject=Project%20enquiry">Start a project</a><a class="pill ghost big" href="tel:+911724000151">(+91) 172-4000151</a></div>
+  </div>
+  <div class="card3d" id="card3d"><div class="cd"><span>Studio</span><p>Office No. 50, D-185, Phase 8B,<br>Industrial Area, Mohali, India</p><span>Write</span><p><a href="mailto:info@codexstream.com">info@codexstream.com</a></p><span>Web</span><p><a href="https://codexstream.com" rel="noopener">codexstream.com</a></p></div></div>
+  <p class="legal">© 2026 CodeXstream. All rights reserved.</p>
+</section>
+
+</main>
+
+<nav id="idx" aria-label="Index" hidden>
+  <ol>
+    <li><a href="#" data-p="0"><i>01</i>Signal</a></li><li><a href="#" data-p="1.55"><i>02</i>Structure</a></li><li><a href="#" data-p="3.6"><i>03</i>Capabilities</a></li>
+    <li><a href="#" data-p="7"><i>04</i>Method</a></li><li><a href="#" data-p="10.1"><i>05</i>Work</a></li><li><a href="#" data-p="12.9"><i>06</i>Contact</a></li>
+  </ol>
+</nav>
+
+<div class="cur" aria-hidden="true"><i></i></div>
+<div id="spacer"></div>
+
+<script src="world.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
